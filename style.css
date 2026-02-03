@@ -1,0 +1,52 @@
+body{
+    background-color:rgb(179, 244, 244);
+}
+
+h1{
+    text-align: center
+}
+
+#paragraph2{
+    border: 5px solid green;
+    padding: 30px;
+    background-color: white;
+    width: 40%;
+}
+
+p.blue{
+    background-color: rgb(11, 11, 147);
+    color: white
+    
+}
+
+h1{
+    font-size: 30px;
+}
+
+h2{
+    font-size: 30px;
+
+}
+
+a[href*="w3schools.com"]{
+    color: red;
+}
+
+ol{
+    list-style-type: decimal-leading-zero;
+}
+
+
+table{
+    border-collapse: collapse;
+    width: 40%;
+    background: white;
+}
+
+th{
+    background-color: rgb(150, 143, 143);
+}
+
+th, td{
+    border: 2px solid black;
+}
